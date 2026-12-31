@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Retail Big Data Analytics using Hadoop and MapReduce - student laboratory project.">
+  <title>Retail Big Data Analytics | Project</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">R</span> Retail Analytics</a>
+    <nav>
+      <a href="#overview">Overview</a>
+      <a href="#results">Key Results</a>
+      <a href="#report">Report</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">UNIT I · LABORATORY PROJECT</p>
+        <h1>Retail Big Data Analytics <span>Using Hadoop and MapReduce</span></h1>
+        <p class="intro">A simple batch analytics project that processes retail transaction data and summarizes sales across stores, products, categories and time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#report">View project report</a>
+          <a class="button secondary" href="report.pdf" download>Download PDF</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="mini-label">PROJECT SNAPSHOT</div>
+        <div class="big-number">100,000</div>
+        <p>Retail transactions in the reference dataset</p>
+        <div class="snapshot-line"><span>Stores</span><strong>200</strong></div>
+        <div class="snapshot-line"><span>Products</span><strong>20</strong></div>
+        <div class="snapshot-line"><span>Categories</span><strong>5</strong></div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="section-heading">
+        <p class="eyebrow">PROJECT OVERVIEW</p>
+        <h2>What this project does</h2>
+        <p>The workflow generates a synthetic retail dataset, stores it in HDFS, processes it with Hadoop Streaming MapReduce, and presents the aggregated results.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><span>01</span><h3>Generate data</h3><p>Create a repeatable CSV dataset containing retail transactions.</p></article>
+        <article class="step"><span>02</span><h3>Store in HDFS</h3><p>Upload the dataset to the Hadoop Distributed File System.</p></article>
+        <article class="step"><span>03</span><h3>Process with MapReduce</h3><p>Mapper emits key-value records and Reducer calculates totals.</p></article>
+        <article class="step"><span>04</span><h3>Review insights</h3><p>Summarize sales by store, product, category, day and hour.</p></article>
+      </div>
+    </section>
+
+    <section class="section results-section" id="results">
+      <div class="section-heading">
+        <p class="eyebrow">REFERENCE OUTPUT</p>
+        <h2>Key results</h2>
+        <p>Values below are the fixed-seed reference results documented in the laboratory report.</p>
+      </div>
+      <div class="metrics">
+        <article class="metric"><p>Total revenue</p><h3>₹2,497,708,920</h3><small>Across 100,000 transactions</small></article>
+        <article class="metric"><p>Top revenue store</p><h3>S155</h3><small>₹16,111,050</small></article>
+        <article class="metric"><p>Best-selling product</p><h3>Headphones</h3><small>15,485 units</small></article>
+        <article class="metric"><p>Peak hour</p><h3>00:00–00:59</h3><small>₹112,317,175 revenue</small></article>
+      </div>
+      <p class="note"><strong>Note:</strong> The dataset is synthetic. These are reference values, not real retail business results or personally verified Hadoop execution results.</p>
+    </section>
+
+    <section class="section report-section" id="report">
+      <div class="report-heading">
+        <div>
+          <p class="eyebrow">DOCUMENT</p>
+          <h2>Project report</h2>
+          <p>Read the laboratory report below or download a copy.</p>
+        </div>
+        <a class="button primary" href="report.pdf" download>Download report ↓</a>
+      </div>
+      <div class="pdf-frame">
+        <iframe src="report.pdf" title="Retail Big Data Analytics laboratory report"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>Retail Big Data Analytics</strong><p>Unit I Laboratory Report</p></div>
+    <div class="student">Prepared by <strong>Syed Bilal Younus</strong><br>Department of CSE - K</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
